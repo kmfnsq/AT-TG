@@ -3390,7 +3390,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e6dbb8fa1037d84984a920f86a9ee7e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shooter
-  bullet: {fileID: 0}
+  bullet: {fileID: 560124773463188866, guid: 78737c1afdf85c541aa468d27d6336a9, type: 3}
   power: 1500
   moveSpeed: 2
 --- !u!1 &410087039

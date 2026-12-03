@@ -15,15 +15,17 @@ public class Shooter : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Player/Move");
         attackAction = InputSystem.actions.FindAction("Player/Attack");
     }
-    
-    void Start()
-    {
-        
-    }
 
     void Update()
     {
         Vector2 move = moveAction.ReadValue<Vector2>() * moveSpeed * Time.deltaTime;
         transform.Translate(move.x, move.y, 0f);
+
+        if (attackAction.WasPressedThisFrame())
+        {
+            Rigidbody instance = Instantiate(bullet, transform.position, transform.rotation);
+            Vector3 forward = transform.TransformDirection(Vector3.forward);
+            instance.AddForce(forward * power);
+        }
     }
 }
