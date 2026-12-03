@@ -4,7 +4,7 @@ Hasło do materiałów: `gry26`
 ## Lista laboratoriów
 | Laboratorium | Temat | Status |
 |---|---|---|
-| [Laboratorium_01/](./Laboratorium_01/) | [Konspekt 1. Scena, fizyka, skrypt i prefabrykat](./Laboratorium_01/Konspekt_01.pdf) | W trakcie |
+| [Laboratorium_01/](./Laboratorium_01/) | [Konspekt 1. Scena, fizyka, skrypt i prefabrykat](./Laboratorium_01/Konspekt_01.pdf) | Ukończono |
 | [Laboratorium_02/](./Laboratorium_02/) | [Konspekt 2. Wyspa: teren i gracz](./Laboratorium_02/Konspekt_02.pdf) | W trakcie |
 | [Laboratorium_03/](./Laboratorium_03/) | [Konspekt 3. Barak: model, animacja, drzwi i kolizja](./Laboratorium_03/Konspekt_03.pdf) | W trakcie |
 | [Laboratorium_04/](./Laboratorium_04/) | [Konspekt 4. Drzwi: zamykanie, promień i strefa wyzwalania](./Laboratorium_04/Konspekt_04.pdf) | W trakcie |
