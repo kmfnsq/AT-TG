@@ -38,3 +38,6 @@ Hasło do materiałów: `gry26`
 - [Steam](https://store.steampowered.com/)
 - [Google Play](https://play.google.com/store/games?hl=pl)
 - [Itch.io](https://itch.io/)
+
+## Uwagi
+- Żeby wczytać scenę z Laboratorium należy ją najpierw wybrać manualnie z folderu *Scenes/* w oknie `Projects`
