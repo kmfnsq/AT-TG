@@ -3392,7 +3392,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shooter
   bullet: {fileID: 560124773463188866, guid: 78737c1afdf85c541aa468d27d6336a9, type: 3}
   power: 1500
-  moveSpeed: 2
+  moveSpeed: 5
+  lookSpeed: 120
+  minPitch: -80
+  maxPitch: 80
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
