@@ -4,21 +4,21 @@ Hasło do materiałów: `gry26`
 ## Lista laboratoriów
 | Laboratorium | Temat | Status |
 |---|---|---|
-| [Laboratorium_01/](./Laboratorium01/) | [Konspekt 1. Scena, fizyka, skrypt i prefabrykat](./Laboratorium01/Konspekt_01.pdf) | W trakcie |
-| [Laboratorium_02/](./Laboratorium02/) | [Konspekt 2. Wyspa: teren i gracz](./Laboratorium02/Konspekt_02.pdf) | W trakcie |
-| [Laboratorium_03/](./Laboratorium03/) | [Konspekt 3. Barak: model, animacja, drzwi i kolizja](./Laboratorium03/Konspekt_03.pdf) | W trakcie |
-| [Laboratorium_04/](./Laboratorium04/) | [Konspekt 4. Drzwi: zamykanie, promień i strefa wyzwalania](./Laboratorium04/Konspekt_04.pdf) | W trakcie |
-| [Laboratorium_05/](./Laboratorium05/) | [Konspekt 5. Ogniwa: przedmioty do zebrania i ekwipunek](./Laboratorium05/Konspekt_05.pdf) | W trakcie |
-| [Laboratorium_06/](./Laboratorium06/) | [Konspekt 6. Interfejs: wskaźnik ogniw, generator i podpowiedzi](./Laboratorium06/Konspekt_06.pdf) | W trakcie |
-| [Laboratorium_07/](./Laboratorium07/) | [Konspekt 7. Ognisko: cząsteczki, dźwięk 3D i zapałki](./Laboratorium07/Konspekt_07.pdf) | W trakcie |
-| [Laboratorium_08/](./Laboratorium08/) | [Konspekt 8. Strzelnica: rzucanie kokosami](./Laboratorium08/Konspekt_08.pdf) | W trakcie |
-| [Laboratorium_09/](./Laboratorium09/) | [Konspekt 9. Tarcze: trafienia, korutyny i wygrana](./Laboratorium09/Konspekt_09.pdf) | W trakcie |
-| [Laboratorium_10/](./Laboratorium10/) | [Konspekt 10. Otoczenie: słońce, niebo, morze i dźwięk](./Laboratorium10/Konspekt_10.pdf) | W trakcie |
-| [Laboratorium_11/](./Laboratorium11/) | [Konspekt 11. ](./Laboratorium11/Konspekt_11.pdf) | W trakcie |
-| [Laboratorium_12/](./Laboratorium12/) | [Konspekt 12. ](./Laboratorium12/Konspekt_12.pdf) | W trakcie |
-| [Laboratorium_13/](./Laboratorium13/) | [Konspekt 13. ](./Laboratorium13/Konspekt_13.pdf) | W trakcie |
-| [Laboratorium_14/](./Laboratorium14/) | [Konspekt 14. ](./Laboratorium14/Konspekt_14.pdf) | W trakcie |
-| [Laboratorium_15/](./Laboratorium15/) | [Konspekt 15. ](./Laboratorium15/Konspekt_15.pdf) | W trakcie |
+| [Laboratorium_01/](./Laboratorium_01/) | [Konspekt 1. Scena, fizyka, skrypt i prefabrykat](./Laboratorium_01/Konspekt_01.pdf) | W trakcie |
+| [Laboratorium_02/](./Laboratorium_02/) | [Konspekt 2. Wyspa: teren i gracz](./Laboratorium_02/Konspekt_02.pdf) | W trakcie |
+| [Laboratorium_03/](./Laboratorium_03/) | [Konspekt 3. Barak: model, animacja, drzwi i kolizja](./Laboratorium_03/Konspekt_03.pdf) | W trakcie |
+| [Laboratorium_04/](./Laboratorium_04/) | [Konspekt 4. Drzwi: zamykanie, promień i strefa wyzwalania](./Laboratorium_04/Konspekt_04.pdf) | W trakcie |
+| [Laboratorium_05/](./Laboratorium_05/) | [Konspekt 5. Ogniwa: przedmioty do zebrania i ekwipunek](./Laboratorium_05/Konspekt_05.pdf) | W trakcie |
+| [Laboratorium_06/](./Laboratorium_06/) | [Konspekt 6. Interfejs: wskaźnik ogniw, generator i podpowiedzi](./Laboratorium_06/Konspekt_06.pdf) | W trakcie |
+| [Laboratorium_07/](./Laboratorium_07/) | [Konspekt 7. Ognisko: cząsteczki, dźwięk 3D i zapałki](./Laboratorium_07/Konspekt_07.pdf) | W trakcie |
+| [Laboratorium_08/](./Laboratorium_08/) | [Konspekt 8. Strzelnica: rzucanie kokosami](./Laboratorium_08/Konspekt_08.pdf) | W trakcie |
+| [Laboratorium_09/](./Laboratorium_09/) | [Konspekt 9. Tarcze: trafienia, korutyny i wygrana](./Laboratorium_09/Konspekt_09.pdf) | W trakcie |
+| [Laboratorium_10/](./Laboratorium_10/) | [Konspekt 10. Otoczenie: słońce, niebo, morze i dźwięk](./Laboratorium_10/Konspekt_10.pdf) | W trakcie |
+| [Laboratorium_11/](./Laboratorium_11/) | [Konspekt 11. ](./Laboratorium_11/Konspekt_11.pdf) | W trakcie |
+| [Laboratorium_12/](./Laboratorium_12/) | [Konspekt 12. ](./Laboratorium_12/Konspekt_12.pdf) | W trakcie |
+| [Laboratorium_13/](./Laboratorium_13/) | [Konspekt 13. ](./Laboratorium_13/Konspekt_13.pdf) | W trakcie |
+| [Laboratorium_14/](./Laboratorium_14/) | [Konspekt 14. ](./Laboratorium_14/Konspekt_14.pdf) | W trakcie |
+| [Laboratorium_15/](./Laboratorium_15/) | [Konspekt 15. ](./Laboratorium_15/Konspekt_15.pdf) | W trakcie |
 
 ## Lista wykładów
 | Wykład | Temat |
