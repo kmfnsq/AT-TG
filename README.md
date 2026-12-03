@@ -41,4 +41,4 @@ Hasło do materiałów: `gry26`
 
 ## Uwagi
 - Żeby wczytać scenę z Laboratorium należy ją najpierw wybrać manualnie z folderu *Scenes/* w oknie `Projects`
-[Scenes/ w Projects](./scenes_folder.png)
+![Scenes/ w Projects](./scenes_folder.png)
