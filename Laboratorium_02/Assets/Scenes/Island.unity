@@ -556,9 +556,12 @@ MonoBehaviour:
   playerCamera: {fileID: 330585546}
   walkSpeed: 5
   sprintSpeed: 9
+  crouchSpeed: 2.5
   lookSensitivity: 0.1
   jumpHeight: 1.2
   gravity: -20
+  crouchHeight: 1
+  crouchCameraSpeed: 10
 --- !u!143 &1567612734
 CharacterController:
   m_ObjectHideFlags: 0
