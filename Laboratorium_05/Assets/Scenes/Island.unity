@@ -849,11 +849,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 8228510466503836245, guid: eeab92be4881fdd45980ad591a95f15d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 242.14
+      value: 242.71
       objectReference: {fileID: 0}
     - target: {fileID: 8228510466503836245, guid: eeab92be4881fdd45980ad591a95f15d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 30.549
+      value: 28.425
       objectReference: {fileID: 0}
     - target: {fileID: 8228510466503836245, guid: eeab92be4881fdd45980ad591a95f15d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -954,6 +954,7 @@ GameObject:
   - component: {fileID: 1567612734}
   - component: {fileID: 1567612733}
   - component: {fileID: 1567612736}
+  - component: {fileID: 1567612737}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -1038,6 +1039,19 @@ MonoBehaviour:
   playerCamera: {fileID: 330585546}
   reach: 3
   interactAction: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+--- !u!114 &1567612737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567612732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2b54e7f26e6a63499195c46234d0b82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inventory
+  collectSound: {fileID: 8300000, guid: aa447ce99604c4d7db8517ebc2f01e35, type: 3}
 --- !u!1 &1812193491 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0bb1167dbc092409b8c18c9b58c308b1, type: 3}
