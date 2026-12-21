@@ -45,7 +45,9 @@ public class DoorManager : MonoBehaviour
 
     public void DoorCheck()
     {
-        PlayerEntered();
+        doorTimer = 0f;
+        if (!doorIsOpen)
+            Door(true, doorOpenSound);
     }
 
     private void Door(bool open, AudioClip sound)

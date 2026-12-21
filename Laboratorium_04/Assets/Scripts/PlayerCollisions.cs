@@ -14,11 +14,18 @@ public class PlayerCollisions : MonoBehaviour
     {
         Debug.DrawRay(playerCamera.position, playerCamera.forward * reach, Color.red);
 
-        if (!interactAction.action.WasPressedThisFrame())
+        if (Keyboard.current == null || !Keyboard.current.eKey.wasPressedThisFrame)
             return;
 
-        if (Physics.Raycast(playerCamera.position, playerCamera.forward, out RaycastHit hit, reach)
-            && hit.collider.GetComponentInParent<DoorManager>() is DoorManager door)
-            door.DoorCheck();
+        if (Physics.Raycast(playerCamera.position, playerCamera.forward, out RaycastHit hit, reach,
+                            ~0, QueryTriggerInteraction.Ignore))
+        {
+            var door = hit.collider.GetComponentInParent<DoorManager>();
+            if (door == null)
+                door = hit.collider.GetComponentInChildren<DoorManager>();
+
+            if (door != null)
+                door.DoorCheck();
+        }
     }
 }
