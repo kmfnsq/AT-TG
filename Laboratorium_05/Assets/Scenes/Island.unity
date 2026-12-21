@@ -953,7 +953,6 @@ GameObject:
   - component: {fileID: 1567612735}
   - component: {fileID: 1567612734}
   - component: {fileID: 1567612733}
-  - component: {fileID: 1567612736}
   - component: {fileID: 1567612737}
   m_Layer: 0
   m_Name: Player
@@ -1024,21 +1023,6 @@ Transform:
   - {fileID: 330585546}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1567612736
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1567612732}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb2c56fd318e584db1901b53c9d64ac, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerCollisions
-  playerCamera: {fileID: 330585546}
-  reach: 3
-  interactAction: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
 --- !u!114 &1567612737
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1091,6 +1075,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92afbaa25b4c68042b25f99042321e2b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TriggerZone
+  cellsRequired: 4
 --- !u!65 &1812193495
 BoxCollider:
   m_ObjectHideFlags: 0
