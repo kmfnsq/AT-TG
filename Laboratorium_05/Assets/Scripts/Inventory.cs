@@ -11,5 +11,6 @@ public class Inventory : MonoBehaviour
     {
         AudioSource.PlayClipAtPoint(collectSound, transform.position);
         charge++;
+        Debug.Log($"Zebrane ogniwa: {charge}");
     }
 }
