@@ -841,8 +841,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCollisions
   doorOpenSound: {fileID: 8300000, guid: 2da12d9a959a8418bb59129c613a7e5a, type: 3}
-  doorLockedSound: {fileID: 8300000, guid: 2f243ca5356c34d96aad693f0922714a, type: 3}
-  lockedSoundCooldown: 1
+  doorShutSound: {fileID: 8300000, guid: 2f243ca5356c34d96aad693f0922714a, type: 3}
+  doorOpenTime: 3
 --- !u!1 &1812193491 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0bb1167dbc092409b8c18c9b58c308b1, type: 3}
