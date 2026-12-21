@@ -6,7 +6,7 @@ Hasło do materiałów: `gry26`
 |---|---|---|
 | [Laboratorium_01/](./Laboratorium_01/) | [Konspekt 1. Scena, fizyka, skrypt i prefabrykat](./Laboratorium_01/Konspekt_01.pdf) | Ukończono |
 | [Laboratorium_02/](./Laboratorium_02/) | [Konspekt 2. Wyspa: teren i gracz](./Laboratorium_02/Konspekt_02.pdf) | Ukończono |
-| [Laboratorium_03/](./Laboratorium_03/) | [Konspekt 3. Barak: model, animacja, drzwi i kolizja](./Laboratorium_03/Konspekt_03.pdf) | W trakcie |
+| [Laboratorium_03/](./Laboratorium_03/) | [Konspekt 3. Barak: model, animacja, drzwi i kolizja](./Laboratorium_03/Konspekt_03.pdf) | Ukończono |
 | [Laboratorium_04/](./Laboratorium_04/) | [Konspekt 4. Drzwi: zamykanie, promień i strefa wyzwalania](./Laboratorium_04/Konspekt_04.pdf) | W trakcie |
 | [Laboratorium_05/](./Laboratorium_05/) | [Konspekt 5. Ogniwa: przedmioty do zebrania i ekwipunek](./Laboratorium_05/Konspekt_05.pdf) | W trakcie |
 | [Laboratorium_06/](./Laboratorium_06/) | [Konspekt 6. Interfejs: wskaźnik ogniw, generator i podpowiedzi](./Laboratorium_06/Konspekt_06.pdf) | W trakcie |
