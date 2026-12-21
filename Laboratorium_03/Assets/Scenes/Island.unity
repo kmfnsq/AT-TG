@@ -758,6 +758,7 @@ GameObject:
   - component: {fileID: 1567612735}
   - component: {fileID: 1567612734}
   - component: {fileID: 1567612733}
+  - component: {fileID: 1567612736}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -827,6 +828,19 @@ Transform:
   - {fileID: 330585546}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1567612736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567612732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb2c56fd318e584db1901b53c9d64ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerCollisions
+  doorOpenSound: {fileID: 8300000, guid: 2da12d9a959a8418bb59129c613a7e5a, type: 3}
 --- !u!1 &1812193491 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0bb1167dbc092409b8c18c9b58c308b1, type: 3}
