@@ -1,31 +1,50 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-// What the player carries: for now, the number of power cells.
-// Also shows the charge on the screen and on the generator.
 public class Inventory : MonoBehaviour
 {
     [SerializeField] private AudioClip collectSound;
+
     [Header("Charge indicators")]
-    [SerializeField] private Texture2D[] hudCharge;
     [SerializeField] private RawImage chargeHud;
+    [SerializeField] private Image chargeFill;
+    [SerializeField] private TMP_Text chargeText;
+    [SerializeField] private int maxCharge = 4;
+
+    [Header("Generator")]
     [SerializeField] private Texture2D[] meterCharge;
     [SerializeField] private Renderer meter;
 
     private int charge;
     public int Charge => charge;
+    void Awake() => Refresh();
 
     public void CellPickup()
     {
         AudioSource.PlayClipAtPoint(collectSound, transform.position);
         charge++;
-        Debug.Log($"Zebrane ogniwa: {charge}");
+        Refresh();
         HudOn();
-        int level = Mathf.Min(charge, hudCharge.Length - 1);
-        chargeHud.texture = hudCharge[level];
+
+        int level = Mathf.Min(charge, meterCharge.Length - 1);
         meter.material.mainTexture = meterCharge[level];
     }
-    
-    public void HudOn() => chargeHud.enabled = true;
-    public void HudOff() => chargeHud.enabled = false;
+
+    public void HudOn() => SetHud(true);
+    public void HudOff() => SetHud(false);
+
+    private void SetHud(bool visible)
+    {
+        chargeHud.enabled = visible;
+        chargeFill.enabled = visible;
+        chargeText.enabled = visible;
+    }
+
+    private void Refresh()
+    {
+        int shown = Mathf.Min(charge, maxCharge);
+        chargeFill.fillAmount = (float)shown / maxCharge;
+        chargeText.text = $"{shown} / {maxCharge}";
+    }
 }

@@ -9,7 +9,7 @@ Hasło do materiałów: `gry26`
 | [Laboratorium_03/](./Laboratorium_03/) | [Konspekt 3. Barak: model, animacja, drzwi i kolizja](./Laboratorium_03/Konspekt_03.pdf) | Ukończono |
 | [Laboratorium_04/](./Laboratorium_04/) | [Konspekt 4. Drzwi: zamykanie, promień i strefa wyzwalania](./Laboratorium_04/Konspekt_04.pdf) | Ukończono |
 | [Laboratorium_05/](./Laboratorium_05/) | [Konspekt 5. Ogniwa: przedmioty do zebrania i ekwipunek](./Laboratorium_05/Konspekt_05.pdf) | Ukończono |
-| [Laboratorium_06/](./Laboratorium_06/) | [Konspekt 6. Interfejs: wskaźnik ogniw, generator i podpowiedzi](./Laboratorium_06/Konspekt_06.pdf) | W trakcie |
+| [Laboratorium_06/](./Laboratorium_06/) | [Konspekt 6. Interfejs: wskaźnik ogniw, generator i podpowiedzi](./Laboratorium_06/Konspekt_06.pdf) | Ukończono |
 | [Laboratorium_07/](./Laboratorium_07/) | [Konspekt 7. Ognisko: cząsteczki, dźwięk 3D i zapałki](./Laboratorium_07/Konspekt_07.pdf) | W trakcie |
 | [Laboratorium_08/](./Laboratorium_08/) | [Konspekt 8. Strzelnica: rzucanie kokosami](./Laboratorium_08/Konspekt_08.pdf) | W trakcie |
 | [Laboratorium_09/](./Laboratorium_09/) | [Konspekt 9. Tarcze: trafienia, korutyny i wygrana](./Laboratorium_09/Konspekt_09.pdf) | W trakcie |
